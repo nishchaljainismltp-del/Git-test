@@ -6,3 +6,4 @@ function hey()
 function hey2(){
     console.log("hey2");
 }
+console.log("learning git for GsoC");
